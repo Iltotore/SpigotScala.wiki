@@ -8,7 +8,8 @@ Here is an example of a SpigotRunnable executing `Bukkit.broadcastMessage("secon
 ```scala
 SpigotRunnable {
   Bukkit.broadcastMessage("second")
-} each 20 now plugin //Keep in mind you can store the given SpigotRunnable. The `now(plugin)` method launches the task.
+} each 20 now plugin
+//Keep in mind you can store the given SpigotRunnable. The `now(plugin)` method launches the task.
 ```
 
 Here is an example of a SpigotRunnable executing one time `Bukkit.broadcastMessage("10 seconds later")` after 200 ticks (= 10s).
