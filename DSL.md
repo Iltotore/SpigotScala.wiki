@@ -24,3 +24,11 @@ SpigotRunnable {
   Bukkit.broadcastMessage("hey")
 } each 20 after 60 now plugin
 ```
+
+## Main Methods
+
+| Signature | Description |
+| --------- | ----------- |
+| after(ticks: Long) | Set the delay before executing the task. |
+| each(ticks: Long) | Set the delay between each task execution. The task will be executed using `runTaskTimer` |
+| now(plugin: JavaPlugin) | Execute this SpigotRunnable |
