@@ -25,6 +25,8 @@ SpigotRunnable {
 } each 20 after 60 now plugin
 ```
 
+**Note: SpigotScala provides a timer DSL using SpigotTimer.**
+
 ## Main Methods
 
 | Signature | Description |
